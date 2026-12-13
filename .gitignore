@@ -15,3 +15,8 @@ __pycache__/
 .DS_Store
 Thumbs.db
 .vscode/
+
+# Project docs & raw dataset
+implementation_plan.md
+online_retail.csv
+Project Title.docx
